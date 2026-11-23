@@ -16,7 +16,7 @@ Architecture: all
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
- linux-headers,
+ linux-headers-kfocus-26.04-kfocus,
  dkms
 Conflicts: tuxedo-keyboard,
            tuxedo-keyboard-dkms (<= 2.0.0),
