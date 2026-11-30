@@ -1,3 +1,9 @@
+kfocus-keyboard (4.25.0-0kfocus1~beta3) resolute; urgency=medium
+
+  * Backport ite_829x fix for kernel 7.2+ max intensity (#6951)
+
+ -- Aaron Rainbolt <arainbolt@kfocus.org>  Mon, 30 Nov 2026 14:51:33 -0600
+
 kfocus-keyboard (4.25.0-0kfocus1~beta2) resolute; urgency=medium
 
   * Require KFocus kernel headers to avoid installation of unnecessary
