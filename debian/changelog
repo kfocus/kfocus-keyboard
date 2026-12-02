@@ -1,3 +1,9 @@
+kfocus-keyboard (3.1.4-0kfocus10) noble; urgency=medium
+
+  * Recognize ZoneKB API on m2g7 BIOS version (#6970)
+
+ -- Aaron Rainbolt <arainbolt@kfocus.org>  Wed, 02 Dec 2026 10:06:17 -0600
+
 kfocus-keyboard (3.1.4-0kfocus9) noble; urgency=medium
 
   * Patched to support kernels >= 6.17 (#6558)

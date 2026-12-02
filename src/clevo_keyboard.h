@@ -932,7 +932,8 @@ static bool check_zonekb_support(void)
 	 * currently checking the system's model via a DMI check instead.
 	 */
 	if (dmi_match(DMI_PRODUCT_NAME, "X56xWNx")
-		&& dmi_match(DMI_BIOS_VERSION, "1.07.07S3min29")) {
+		&& (dmi_match(DMI_BIOS_VERSION, "1.07.07S3min29")
+			|| dmi_match(DMI_BIOS_VERSION, "1.07.13S3"))) {
 		return true;
 	}
 
